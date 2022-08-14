@@ -1,7 +1,3 @@
-# cs-binds Wiki
-
-Hello!
-
 ## Sources
 
 * https://wiki.teamfortress.com/wiki/Scripting
