@@ -3,3 +3,4 @@
 * https://totalcsgo.com/commands
 * https://developer.valvesoftware.com/wiki/List_of_CS:GO_Cvars
 * https://developer.valvesoftware.com/wiki/Bind
+* https://github.com/Biblioklept/defaultcsgocfg
