@@ -9,5 +9,5 @@
 * https://wiki.teamfortress.com/w/images/c/c8/Config_default.cfg.txt
 * https://blog.leetify.com/csgo-config-location/
 * https://cran.r-project.org/web/packages/khroma/vignettes/tol.html
-https://developer.valvesoftware.com/wiki/Category:Weapons
+* https://developer.valvesoftware.com/wiki/Category:Weapons
 
